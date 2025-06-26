@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CleanSpace Professional Cleaning Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="assets/Styles/style.css" />
+    <link rel="icon" type="image/png" href="assets/Images/Brief-logo.png" />
+</head>
+
+<body>
+    <div id="loader">
+        <div class="loader-content d-flex justify-content-center align-items-center">
+            <img src="assets/Images/Brief-logo.png" alt="CleanSpace Logo" width="80" class="fade-in" />
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <img src="assets/Images/Brief-logo.png" alt="Logo" style="height: 40px;">
+                CleanSpace MK
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#why-us">Why Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="servicesDropdown" role="button" data-bs-toggle="dropdown">
+                            CAREER
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">JOIN US</a></li>
+                            <li><a class="dropdown-item" href="#">OUR CREW</a></li>
+                            <li><a class="dropdown-item" href="#">POSITIONS</a></li>
+                    </ul>
+                    </li>
+                </ul>
+
+                <button id="themeToggle" class="btn btn-sm ms-lg-3 btn-outline-dark rounded-circle d-flex align-items-center justify-content-center" title="Toggle Theme">
+                    <i class="bi bi-moon-fill"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+
+    <header class="hero d-flex align-items-center" id="hero">
+        <div class="container text-center">
+            <div class="hero-inner">
+                <img src="assets/Images/Brief-logo.png" alt="CleanSpace Logo" class="mb-4 hero-logo" />
+                <h1 class="display-3 fw-bold text-white">A Cleaner Space Starts With Us</h1>
+                <p class="lead text-white-50 mb-4">
+                    Expert cleaning for homes, offices & business spaces since 2019.
+                </p>
+                <a href="#contact" class="btn btn-lg btn-light px-5 py-3 fw-semibold">Get a Free Quote</a>
+            </div>
+        </div>
+
+        <a href="#about" class="scroll-down-icon text-white">
+            <i class="bi bi-chevron-double-down fs-1"></i>
+        </a>
+    </header>
+
+    <section id="about" class="py-5 bg-white" data-animate>
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="assets/Images/about-cleaning.jpg" alt="About CleanSpace" class="img-fluid rounded-4 shadow-sm" />
+                </div>
+
+                <div class="col-lg-6">
+                    <h2 id="about-title" class="fw-bold mb-3">About CleanSpace MK</h2>
+                    <p class="text-muted">
+                        Since 2019, CleanSpace MK has been providing professional cleaning services for homes, offices, and businesses across Skopje. Our expert team uses certified eco-friendly products and delivers fast, reliable results with attention to detail.
+                    </p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> Trusted by over 500 happy clients</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> Fully vetted and trained staff</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> Flexible appointments that suit your schedule</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-5" data-animate>
+        <div class="container text-center">
+            <h2 id="services-title" class="fw-bold mb-4">Our Cleaning Services</h2>
+            <p class="text-muted mb-5">We provide professional, reliable, and affordable cleaning for homes, offices, and businesses.</p>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="service-box p-4 h-100 rounded-4 shadow-sm">
+                        <i class="bi bi-house-door-fill fs-1 text-primary mb-3"></i>
+                        <h5 id="home-title" class="fw-semibold mb-2">Home Cleaning</h5>
+                        <p class="text-muted">Daily, weekly, or one-time deep cleaning with eco-safe products and trained staff.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="service-box p-4 h-100 rounded-4 shadow-sm">
+                        <i class="bi bi-building fs-1 text-primary mb-3"></i>
+                        <h5 class="fw-semibold mb-2">Office Cleaning</h5>
+                        <p class="text-muted">Keep your workspace spotless and productive with regular or flexible service plans.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="service-box p-4 h-100 rounded-4 shadow-sm">
+                        <i class="bi bi-stars fs-1 text-primary mb-3"></i>
+                        <h5 class="fw-semibold mb-2">Deep Cleaning</h5>
+                        <p class="text-muted">Detailed, top-to-bottom cleaning for special occasions, moves, or post-renovation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-us" class="py-5 bg-light" data-animate>
+        <div class="container text-center">
+            <h2 id="why-title" class="fw-bold mb-4">Why Choose CleanSpace MK?</h2>
+            <p class="text-muted mb-5">We're more than just a cleaning service — we're your trusted partner in hygiene and comfort.</p>
+
+            <div class="row g-4">
+                <div class="col-md-3 col-6">
+                    <div class="benefit-box px-3 py-4 h-100 rounded-4 shadow-sm">
+                        <i class="bi bi-shield-check fs-1 text-primary mb-2"></i>
+                        <h6 class="fw-semibold">Trusted Team</h6>
+                        <p class="small text-muted">All our cleaners are background-checked & trained.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-6">
+                    <div class="benefit-box px-3 py-4 h-100 rounded-4 shadow-sm">
+                        <i class="bi bi-clock-history fs-1 text-primary mb-2"></i>
+                        <h6 class="fw-semibold">Flexible Scheduling</h6>
+                        <p class="small text-muted">Book at your convenience, no contracts needed.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-6">
+                    <div class="benefit-box px-3 py-4 h-100 rounded-4 shadow-sm">
+                        <i class="bi bi-recycle fs-1 text-primary mb-2"></i>
+                        <h6 class="fw-semibold">Eco-Friendly Products</h6>
+                        <p class="small text-muted">Safe for kids, pets, and the planet.</p>
+                    </div>  
+                </div>
+
+                <div class="col-md-3 col-6">
+                    <div class="benefit-box px-3 py-4 h-100 rounded-4 shadow-sm">
+                        <i class="bi bi-star-fill fs-1 text-primary mb-2"></i>
+                        <h6 class="fw-semibold">Satisfaction Guarantee</h6>
+                        <p class="small text-muted">Not happy? We'll re-clean for free. No questions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="py-5" data-animate>
+        <div class="container text-center">
+            <h2 class="fw-bold mb-4">What Our Clients Say</h2>
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+
+                    <div class="carousel-item active">
+                        <div class="row row-cols-1 row-cols-md-3 g-4 justify-content-center">
+                            <div class="col">
+                                <div class="testimonial-box p-4 rounded-4 shadow-sm h-100 text-center">
+                                    <img src="assets/Images/ana.jpg" class="rounded-circle mb-3" style="width: 80px; height: 80px; object-fit: cover;" alt="Ana P.">
+                                    <h6 class="fw-semibold mb-1">Ana P.</h6>
+                                    <small class="text-muted d-block mb-2">Homeowner</small>
+                                    <p class="mb-3 small">"CleanSpace made my apartment feel brand new. Super friendly and fast!"</p>
+                                    <div class="text-warning">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <div class="testimonial-box p-4 rounded-4 shadow-sm h-100 text-center">
+                                    <img src="assets/Images/marko.jpg" class="rounded-circle mb-3" style="width: 80px; height: 80px; object-fit: cover;" alt="Marko T.">
+                                    <h6 class="fw-semibold mb-1">Marko T.</h6>
+                                    <small class="text-muted d-block mb-2">IT Manager</small>
+                                    <p class="mb-3 small">"Our office has never looked better. Highly recommend for businesses!"</p>
+                                    <div class="text-warning">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <div class="testimonial-box p-4 rounded-4 shadow-sm h-100 text-center">
+                                    <img src="assets/Images/elena.jpg" class="rounded-circle mb-3" style="width: 80px; height: 80px; object-fit: cover;" alt="Elena D.">
+                                    <h6 class="fw-semibold mb-1">Elena D.</h6>
+                                    <small class="text-muted d-block mb-2">Freelancer</small>
+                                    <p class="mb-3 small">"Fast, polite and spotless. Would book again."</p>
+                                    <div class="text-warning">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="row row-cols-1 row-cols-md-3 g-4 justify-content-center">
+                            <div class="col">
+                                <div class="testimonial-box p-4 rounded-4 shadow-sm h-100 text-center">
+                                    <img src="assets/Images/igor.jpg" class="rounded-circle mb-3" style="width: 80px; height: 80px; object-fit: cover;" alt="Igor V.">
+                                    <h6 class="fw-semibold mb-1">Igor V.</h6>
+                                    <small class="text-muted d-block mb-2">Designer</small>
+                                    <p class="mb-3 small">"CleanSpace saved my weekend. My home looks amazing!"</p>
+                                    <div class="text-warning">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <div class="testimonial-box p-4 rounded-4 shadow-sm h-100 text-center">
+                                    <img src="assets/Images/nina.jpg" class="rounded-circle mb-3" style="width: 80px; height: 80px; object-fit: cover;" alt="Nina K.">
+                                    <h6 class="fw-semibold mb-1">Nina K.</h6>
+                                    <small class="text-muted d-block mb-2">Teacher</small>
+                                    <p class="mb-3 small">"Very flexible scheduling. Super helpful team!"</p>
+                                    <div class="text-warning">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <div class="testimonial-box p-4 rounded-4 shadow-sm h-100 text-center">
+                                    <img src="assets/Images/kristijan.jpg" class="rounded-circle mb-3" style="width: 80px; height: 80px; object-fit: cover;" alt="Kristijan S.">
+                                    <h6 class="fw-semibold mb-1">Kristijan S.</h6>
+                                    <small class="text-muted d-block mb-2">Student</small>
+                                    <p class="mb-3 small">"It’s the cleanest our apartment has ever been. No cap."</p>
+                                    <div class="text-warning">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                                    </div>
+                                </div>
+                            </div> 
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="row row-cols-1 row-cols-md-3 g-4 justify-content-center">
+                            <div class="col">
+                                <div class="testimonial-box p-4 rounded-4 shadow-sm h-100 text-center">
+                                    <img src="assets/Images/biljana.jpg" class="rounded-circle mb-3" style="width: 80px; height: 80px; object-fit: cover;" alt="Biljana D.">
+                                    <h6 class="fw-semibold mb-1">Biljana D.</h6>
+                                    <small class="text-muted d-block mb-2">HR Manager</small>
+                                    <p class="mb-3 small">"Best deep cleaning in Skopje. Thank you CleanSpace!"</p>
+                                    <div class="text-warning">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <div class="testimonial-box p-4 rounded-4 shadow-sm h-100 text-center">
+                                    <img src="assets/Images/petar.jpg" class="rounded-circle mb-3" style="width: 80px; height: 80px; object-fit: cover;" alt="Petar R.">
+                                    <h6 class="fw-semibold mb-1">Petar R.</h6>
+                                    <small class="text-muted d-block mb-2">Mechanic</small>
+                                    <p class="mb-3 small">"Reasonable prices and great results."</p>
+                                    <div class="text-warning">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <div class="testimonial-box p-4 rounded-4 shadow-sm h-100 text-center">
+                                    <img src="assets/Images/dragana.jpg" class="rounded-circle mb-3" style="width: 80px; height: 80px; object-fit: cover;" alt="Dragana Z.">
+                                    <h6 class="fw-semibold mb-1">Dragana Z.</h6>
+                                    <small class="text-muted d-block mb-2">Accountant</small>
+                                    <p class="mb-3 small">"The team arrived on time and left our house spotless."</p>
+                                    <div class="text-warning">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="py-5" data-animate>
+        <div class="container text-center">
+            <h2 class="fw-bold mb-4">Gallery</h2>
+
+            <div id="galleryCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+                            <div class="col">
+                                <a href="#" data-bs-toggle="modal" data-bs-target="#galleryModal" data-img="assets/Images/gallery1.jpg">
+                                    <img src="assets/Images/gallery1.jpg" class="img-fluid rounded-4 shadow-sm" />
+                                </a>
+                            </div>
+                            <div class="col">
+                                <a href="#" data-bs-toggle="modal" data-bs-target="#galleryModal" data-img="assets/Images/gallery2.jpg">
+                                    <img src="assets/Images/gallery2.jpg" class="img-fluid rounded-4 shadow-sm" />
+                                </a>
+                            </div>
+                            <div class="col">
+                                <a href="#" data-bs-toggle="modal" data-bs-target="#galleryModal" data-img="assets/Images/gallery3.jpg">
+                                    <img src="assets/Images/gallery3.jpg" class="img-fluid rounded-4 shadow-sm" />
+                                </a>
+                            </div>
+                            <div class="col">
+                                <a href="#" data-bs-toggle="modal" data-bs-target="#galleryModal" data-img="assets/Images/gallery4.jpg">
+                                    <img src="assets/Images/gallery4.jpg" class="img-fluid rounded-4 shadow-sm" />
+                                </a>
+                            </div>
+                            <div class="col">
+                                <a href="#" data-bs-toggle="modal" data-bs-target="#galleryModal" data-img="assets/Images/gallery5.jpg">
+                                    <img src="assets/Images/gallery5.jpg" class="img-fluid rounded-4 shadow-sm" />
+                                </a>
+                            </div>
+                            <div class="col">
+                                <a href="#" data-bs-toggle="modal" data-bs-target="#galleryModal" data-img="assets/Images/gallery6.jpg">
+                                    <img src="assets/Images/gallery6.jpg" class="img-fluid rounded-4 shadow-sm" />
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+                            <div class="col">
+                                <a href="#" data-bs-toggle="modal" data-bs-target="#galleryModal" data-img="assets/Images/gallery7.jpg">
+                                    <img src="assets/Images/gallery7.jpg" class="img-fluid rounded-4 shadow-sm" />
+                                </a>
+                            </div>
+                            <div class="col">
+                                <a href="#" data-bs-toggle="modal" data-bs-target="#galleryModal" data-img="assets/Images/gallery8.jpg">
+                                    <img src="assets/Images/gallery8.jpg" class="img-fluid rounded-4 shadow-sm" />
+                                </a>
+                            </div>
+                            <div class="col">
+                                <a href="#" data-bs-toggle="modal" data-bs-target="#galleryModal" data-img="assets/Images/gallery9.jpg">
+                                    <img src="assets/Images/gallery9.jpg" class="img-fluid rounded-4 shadow-sm" />
+                                </a>
+                            </div>
+                            <div class="col">
+                                <a href="#" data-bs-toggle="modal" data-bs-target="#galleryModal" data-img="assets/Images/gallery10.jpg">
+                                    <img src="assets/Images/gallery10.jpg" class="img-fluid rounded-4 shadow-sm" />
+                                </a>
+                            </div>
+                            <div class="col">
+                                <a href="#" data-bs-toggle="modal" data-bs-target="#galleryModal" data-img="assets/Images/gallery11.jpg">
+                                    <img src="assets/Images/gallery11.jpg" class="img-fluid rounded-4 shadow-sm" />
+                                </a>
+                            </div>
+                            <div class="col">
+                                <a href="#" data-bs-toggle="modal" data-bs-target="#galleryModal" data-img="assets/Images/gallery12.jpg">
+                                    <img src="assets/Images/gallery12.jpg" class="img-fluid rounded-4 shadow-sm" />
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+                            <div class="col">
+                                <a href="#" data-bs-toggle="modal" data-bs-target="#galleryModal" data-img="assets/Images/gallery13.jpg">
+                                    <img src="assets/Images/gallery13.jpg" class="img-fluid rounded-4 shadow-sm" />
+                                </a>
+                            </div>
+                            <div class="col">
+                                <a href="#" data-bs-toggle="modal" data-bs-target="#galleryModal" data-img="assets/Images/gallery14.jpg">
+                                    <img src="assets/Images/gallery14.jpg" class="img-fluid rounded-4 shadow-sm" />
+                                </a>
+                            </div>
+                            <div class="col">
+                                <a href="#" data-bs-toggle="modal" data-bs-target="#galleryModal" data-img="assets/Images/gallery15.jpg">
+                                    <img src="assets/Images/gallery15.jpg" class="img-fluid rounded-4 shadow-sm" />
+                                </a>
+                            </div>
+                            <div class="col">
+                                <a href="#" data-bs-toggle="modal" data-bs-target="#galleryModal" data-img="assets/Images/gallery16.jpg">
+                                    <img src="assets/Images/gallery16.jpg" class="img-fluid rounded-4 shadow-sm" />
+                                </a>
+                            </div>
+                            <div class="col">
+                                <a href="#" data-bs-toggle="modal" data-bs-target="#galleryModal" data-img="assets/Images/gallery17.jpg">
+                                    <img src="assets/Images/gallery17.jpg" class="img-fluid rounded-4 shadow-sm" />
+                                </a>
+                            </div>
+                            <div class="col">
+                                <a href="#" data-bs-toggle="modal" data-bs-target="#galleryModal" data-img="assets/Images/gallery18.jpg">
+                                    <img src="assets/Images/gallery18.jpg" class="img-fluid rounded-4 shadow-sm" />
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#galleryCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#galleryCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade" id="galleryModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content bg-transparent border-0">
+                <div class="modal-body p-0">
+                    <img id="modalImage" src="" class="img-fluid rounded-4 w-100" alt="Gallery Image">
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <section id="contact" class="py-5" data-animate>
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-md-6">
+                    <h2 class="fw-bold mb-4">Get In Touch</h2>
+                    <form>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Your Name" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+
+                    <div class="modal fade" id="thankYouModal" tabindex="-1" aria-labelledby="thankYouLabel" aria-hidden="true">
+                        <div class="modal-dialog modal-dialog-centered">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h5 class="modal-title" id="thankYouLabel">Thank You!</h5>
+                                </div>
+                                <div class="modal-body">
+                                    Your message has been sent successfully.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <h4 id="contact-title" class="fw-semibold">Contact Info</h4>
+                    <p class="mb-1"><i class="bi bi-geo-alt-fill me-2"></i> Ул. Македонија 123, 1000 Скопје</p>
+                    <p class="mb-1"><i class="bi bi-telephone-fill me-2"></i> +389 78 456 789</p>
+                    <p><i class="bi bi-envelope-fill me-2"></i> info@cleanspace.mk</p>
+                    <div class="mt-4">
+                        <iframe src="https://maps.google.com/maps?q=Skopje&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="200" style="border:0;" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <a href="#" class="scroll-top-btn btn btn-primary rounded-circle" data-animate>
+        <i class="bi bi-arrow-up"></i>
+    </a>
+    <div id="scrollProgress"></div>
+
+    <footer class="footer bg-white pt-5 border-top">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-md-4">
+                    <a href="#hero">
+                        <img src="assets/Images/Brief-logo.png" alt="CleanSpace Logo" style="height: 50px;" class="mb-3">
+                    </a>
+                    <p class="small">CleanSpace MK provides reliable, eco-friendly cleaning services for homes and businesses across Skopje.</p>
+                </div>
+
+                <div class="col-md-2">
+                    <h6 class="fw-bold">Quick Links</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="#about" class="text-decoration-none">About Us</a></li>
+                        <li><a href="#services" class="text-decoration-none">Services</a></li>
+                        <li><a href="#gallery" class="text-decoration-none">Gallery</a></li>
+                        <li><a href="#contact" class="text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3">
+                    <h6 class="fw-bold">Services</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="#services" class="text-decoration-none">Home Cleaning</a></li>
+                        <li><a href="#services" class="text-decoration-none">Office Cleaning</a></li>
+                        <li><a href="#services" class="text-decoration-none">Deep Cleaning</a></li>
+                        <li><a href="#services" class="text-decoration-none">Eco-Friendly</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3">
+                    <h6 class="fw-bold">Newsletter</h6>
+                    <p class="small">Stay updated with our offers and news.</p>
+                    <form>
+                        <div class="input-group mb-2">
+                            <input type="email" class="form-control form-control-sm" placeholder="Your email" required>
+                            <button class="btn btn-sm btn-primary" type="submit">Subscribe</button>
+                        </div>
+                        <div class="modal fade" id="newsletterModal" tabindex="-1" aria-labelledby="newsletterLabel" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered">
+                                <div class="modal-content text-center p-4">
+                                    <div class="modal-header border-0">
+                                        <h5 class="modal-title w-100" id="newsletterLabel">You're Subscribed!</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                    </div>
+                                    <div class="modal-body">
+                                        <p class="mb-0">Thanks for joining our mailing list. You'll hear from us soon! 🧽</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+
+            <hr class="my-4">
+
+            <div class="text-center small text-muted">
+                &copy; 2025 CleanSpace MK. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/JavaScript/index.js"></script>
+</body>
+</html>
