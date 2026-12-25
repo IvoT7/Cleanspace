@@ -59,7 +59,7 @@ Built as part of a junior front-end developer test.
 
 ## 🧠 Author
 
-**Ivo Sardzovski**  
+**Ivo Sardzoski**  
 💼 Junior Web Designer Test Project  
 📍 Skopje, North Macedonia
 
